@@ -111,7 +111,7 @@ export default function App() {
         {frame.join('\n')}
       </pre>
       <p style={{ color: '#335', marginTop: '1rem', fontSize: '0.7rem', letterSpacing: '0.2em' }}>
-        EARTH · LIVE VIEW
+        PLAY BORDERLINES
       </p>
     </div>
   )
